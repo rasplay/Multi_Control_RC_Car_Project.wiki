@@ -6,8 +6,9 @@
 
 | Section | Keyboard | Joystick | Android | ISO | WEB | Sensor | 
 |:-------:|:-------:|:------:|:-------:|:-------:|:------:|:------:|
-|Controller|   O    |  O    |   O    |   O    |   O    |   O   |
-|   a   |   b    |   c    |   a    |   b    |   c    |   c    |
+|Motor Control|   O    |  O    |   O    |   O    |   O    |   O   |
+|CAMERA|   X    |  X    |   X    |   X    |  O |   X  |
+|GPS|   X    |  X    |   X    |   X    |  O |   X  |
 
 
 ### Keyboard Controller
