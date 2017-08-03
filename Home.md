@@ -4,11 +4,9 @@
 
 ## Support Controller Source
 
-| Section | Keyboard | Joystick | Android | ISO | WEB |
-|:-------|-------:|------:|-------:|:-------:|
-|   Control |   A    |   C    | C     |D     |E     |
-|:-------|-------:|------:|-------:|:-------:|
-|   Control |   A    |   C    | C     |D     |E     |
+| column | column | column | 
+|:-------|-------:|:------:|
+|   a    |   b    |   c    |
 
 ### Keyboard Controller
 * USB_Bluetooth_Keyboard
