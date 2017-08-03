@@ -2,7 +2,7 @@
 
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="800">
 
-***
+<img src="https://i1.wp.com/shop.rasplay.org/wp-content/uploads/2015/07/pakage_1.jpg" width="800">
 
 ### RAS RC-Car support controller 
 
