@@ -2,7 +2,7 @@
 
 ## [OpenMake OpenProject Movie](https://youtu.be/CXtaIAYRl5U)
 
-<img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="750">
+<img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="700">
 
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RAS_RC.jpg" width="800">
 
