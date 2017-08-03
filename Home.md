@@ -1,4 +1,4 @@
-# Welcome to the Multi_Control_RC_Car_Project wiki!
+# Multi_Control_RC_Car_Project wiki!
 
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="800">
 
