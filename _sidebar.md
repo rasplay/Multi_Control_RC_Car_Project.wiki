@@ -1,5 +1,5 @@
 
-## [H/W]MultiPi PLUS V1.3
+## [H/W]MultiPi PLUS
 * [PCB Gerber](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Gerber)
 * [Manual](https://github.com/rasplay/Multi_Control_RC_Car_Project/blob/master/Multi-Pi%20Plus_1507.pdf)
 
