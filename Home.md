@@ -6,7 +6,7 @@
 
 | Section | Keyboard | Joystick | Android | ISO | WEB | Sensor | 
 |:-------:|:-------:|:------:|:-------:|:-------:|:------:|:------:|
-|Motor Control|   O    |  O    |   O    |   O    |   O    |   O   |
+|Motor|   O    |  O    |   O    |   O    |   O    |   O   |
 |CAMERA|   X    |  X    |   X    |   X    |  O |   X  |
 |GPS|   X    |  X    |   X    |   X    |  O |   X  |
 
