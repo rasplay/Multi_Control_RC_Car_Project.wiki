@@ -6,7 +6,7 @@
 
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RAS_RC.jpg" width="700">
 
-<img src="https://i1.wp.com/shop.rasplay.org/wp-content/uploads/2015/07/pakage_1.jpg" width="700">
+<img src="https://shop.rasplay.org/wp-content/uploads/2015/07/pakage_1.jpg" width="700">
 
 ## MultiPi Plus
 
