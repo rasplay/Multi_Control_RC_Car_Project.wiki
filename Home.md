@@ -5,7 +5,7 @@
 ## Support Controller Source
 
 | column | column | column | 
-|:-------|-------:|:------:|
+|:-------:|:-------:|:------:|
 |   a    |   b    |   c    |
 
 ### Keyboard Controller
