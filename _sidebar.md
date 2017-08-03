@@ -19,5 +19,5 @@
 * [WEB_TouchPi_RC](WEB_TouchPi_RC)
 
 ### Sensor & ETC 
-* [WEB_Tracking_multicontrolRCCar](WEB_Tracking_multicontrolRCCar)
-* [6_axis_gyro](6_axis_gyro)
+* [WEB_Tracking](WEB_Tracking_multicontrolRCCar)
+* [6_axis_gyro](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/6_axis_gyro)
