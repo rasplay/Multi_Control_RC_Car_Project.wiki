@@ -8,7 +8,7 @@
 * [Wii_Joystick](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Wii_Joystick)
 * [Xbox360_Joystick](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Xbox360_Joystick)
 
-### SmartPhone(Android) Controller 
+### Android Controller 
 * [Android_Accelerometer](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Android_Accelerometer)
 * [Android_RCPiRemote](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Android_RCPiRemote)
 * [Android_joypad](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Android_joypad)
