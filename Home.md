@@ -1,6 +1,6 @@
 # Welcome to the Multi_Control_RC_Car_Project wiki!
 
-![](https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg)
+<img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="800">
 
 ***
 
