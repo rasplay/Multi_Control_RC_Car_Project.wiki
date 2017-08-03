@@ -4,10 +4,10 @@
 
 ## Support Controller Source
 
-| column | column | column | column | column | column | 
-|:-------:|:-------:|:------:|:-------:|:-------:|:------:|
-|   a    |   b    |   c    |   a    |   b    |   c    |
-|   a    |   b    |   c    |   a    |   b    |   c    |
+| Section | Keyboard | Joystick | Android | ISO | WEB | Sensor | 
+|:-------:|:-------:|:------:|:-------:|:-------:|:------:|:------:|
+|Controller|   O    |  O    |   O    |   O    |   O    |   O   |
+|   a   |   b    |   c    |   a    |   b    |   c    |   c    |
 
 
 ### Keyboard Controller
