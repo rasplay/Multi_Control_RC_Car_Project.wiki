@@ -1,5 +1,7 @@
 # Welcome to the Multi_Control_RC_Car_Project wiki!
 
+## [Getting Started](First-Installation)
+
 ## Keyboard Controller
 * [USB_Bluetooth_Keyboard](USB_Bluetooth_Keyboard)
 
