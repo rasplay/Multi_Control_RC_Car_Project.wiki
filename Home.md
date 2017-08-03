@@ -1,6 +1,10 @@
 # Welcome to the Multi_Control_RC_Car_Project wiki!
 
-## Support Communication method and Add Function
+![](https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg)
+
+***
+
+### RAS RC-Car support controller 
 
 | Section | Keyboard | Joystick | Android | ISO | WEB | Sensor | 
 |:-------:|:-------:|:------:|:-------:|:-------:|:------:|:------:|
@@ -9,3 +13,14 @@
 |WiFi|  O    |  O    |   O    |   X    |  O |   X  |
 |CAMERA|   X    |  X    |   X    |   X    |  O |   X  |
 |GPS|   X    |  X    |   X    |   X    |  O |   X  |
+
+### RAS RC-Car has been used RaspberryPi GPIO PIN
+
+* **Motor Drive** : SN754410NE 
+* **RaspberryPi GPIO**   
+   - Motor A : GPIO 20, GPIO 21
+   - Motor B : GPIO 23, GPIO 24
+   - Front LED : GPIO 16
+   - Back LED : GPIO 26
+
+***
