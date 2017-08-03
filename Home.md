@@ -9,17 +9,7 @@
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RAS_RC.jpg" width="700">
 <img src="https://shop.rasplay.org/wp-content/uploads/2015/07/pakage_1.jpg" width="700">
 
-## RAS RC-Car support controller 
-| Section | Keyboard | Joystick | Android | ISO | WEB | Sensor | 
-|:-------:|:-------:|:------:|:-------:|:-------:|:------:|:------:|
-|Motor|   O    |  O    |   O    |   O    |   O    |   O   |
-|Bluetooth|  O    |  O    |   O    |   X    |  X |   O  |
-|WiFi|  O    |  O    |   O    |   X    |  O |   X  |
-|CAMERA|   X    |  X    |   X    |   X    |  O |   X  |
-|GPS|   X    |  X    |   X    |   X    |  O |   X  |
-
 ## MultiPi Plus PCB Design
-
 <img src="https://github.com/rasplay/Multi_Control_RC_Car_Project/blob/master/IMG/KakaoTalk_20141201_175439242.png" width=“700”>
 
 ## RAS RC-Car has been used RaspberryPi GPIO PIN
@@ -28,3 +18,12 @@
 * **RaspberryPi GPIO**   
    - Motor A : GPIO 4, GPIO 27
    - Motor B : GPIO 17, GPIO 22
+
+## RAS RC-Car support controller 
+| Section | Keyboard | Joystick | Android | ISO | WEB | Sensor | 
+|:-------:|:-------:|:------:|:-------:|:-------:|:------:|:------:|
+|Motor|   O    |  O    |   O    |   O    |   O    |   O   |
+|Bluetooth|  O    |  O    |   O    |   X    |  X |   O  |
+|WiFi|  O    |  O    |   O    |   X    |  O |   X  |
+|CAMERA|   X    |  X    |   X    |   X    |  O |   X  |
+|GPS|   X    |  X    |   X    |   X    |  O |   X  |
