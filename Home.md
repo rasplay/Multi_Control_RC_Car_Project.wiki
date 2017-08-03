@@ -8,6 +8,10 @@
 
 <img src="https://i1.wp.com/shop.rasplay.org/wp-content/uploads/2015/07/pakage_1.jpg" width="800">
 
+## MultiPi Plus
+
+<img src="https://github.com/rasplay/Multi_Control_RC_Car_Project/blob/master/IMG/KakaoTalk_20141201_175439242.png">
+
 ## RAS RC-Car support controller 
 
 | Section | Keyboard | Joystick | Android | ISO | WEB | Sensor | 
