@@ -10,7 +10,7 @@
 <img src="https://github.com/rasplay/Multi_Control_RC_Car_Project/blob/master/IMG/pakage_1.jpg" width="700">
 
 ## MultiPi Plus PCB Design
-<img src="https://github.com/rasplay/Multi_Control_RC_Car_Project/blob/master/IMG/KakaoTalk_20141201_175439242.png" width=“700”>
+<img src="https://github.com/rasplay/Multi_Control_RC_Car_Project/blob/master/IMG/pcb_2.jpg" width=“700”>
 <img src="https://github.com/rasplay/Multi_Control_RC_Car_Project/blob/master/IMG/KakaoTalk_20150723_2106138.jpg" width=“700”>
 
 ## RAS RC-Car has been used RaspberryPi GPIO PIN
