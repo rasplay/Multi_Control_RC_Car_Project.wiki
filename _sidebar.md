@@ -10,7 +10,7 @@
 
 ### Joystick Controller
 * [USB_Bluetooth_Joystick](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/USB_Bluetooth_Joystick)
-* [Wii_Joystick](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Wii_Joystick)
+* [Wii_Remote](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Wii_Joystick)
 * [Xbox360_Joystick](https://github.com/rasplay/Multi_Control_RC_Car_Project/tree/master/Xbox360_Joystick)
 
 ### Android Controller 
